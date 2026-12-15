@@ -42,9 +42,9 @@ This analysis helps answer the following questions:
 
 
 
-3--Write a query that displays the owner's full name, the pet's name and kind,  the description and the ProcedureDate of the procedures performed, 
---including only Ear Crop, Lx Patella Repair, and Rabies
-----Order By ProcedureDate form highest to lowest.
+3- Write a query that displays the owner's full name, the pet's name and kind,  the description and the ProcedureDate of the procedures performed, 
+including only Ear Crop, Lx Patella Repair, and Rabies
+Order By ProcedureDate form highest to lowest.
 
 This analysis helps answer the following questions:
 1. Which pets have undergone these specific procedures?
@@ -55,8 +55,7 @@ This analysis helps answer the following questions:
 
    
 
-4- --Common Table Expressions (CTEs)
---Who is the owner of the only pet that underwent a Radical Mastectomy, and what is the owner's address?
+4- Who is the owner of the only pet that underwent a Radical Mastectomy, and what is the owner's address?
 
 This analysis helps answer the following questions:
 1. Who owns the pet that received this specific medical procedure?
@@ -67,10 +66,10 @@ This analysis helps answer the following questions:
    
 
 
-5---- Write a query that display the pet's name and kind, the owner's full name, the ProcedureDate.Calculate the total number of vaccinations for each pet.
--- Use a CTE to calculate the results.
---Sort the results from highest to lowest vaccination count.
---Display only the top 10 pets.
+5- Write a query that display the pet's name and kind, the owner's full name, the ProcedureDate.Calculate the total number of vaccinations for each pet.
+Use a CTE to calculate the results.
+Sort the results from highest to lowest vaccination count.
+Display only the top 10 pets.
 
 This analysis helps answer the following questions:
 1. Which pets have received the highest number of vaccinations?
@@ -81,11 +80,11 @@ This analysis helps answer the following questions:
 
 
 
-6-----Write a query that shows the pets that had a procedure on 2016-02-04.
+6- Write a query that shows the pets that had a procedure on 2016-02-04.
 
--- Display the pet's name, sex, gender, age, kind, and the owner's full name.
+Display the pet's name, sex, gender, age, kind, and the owner's full name.
 
---What is the name of the  pet vaccinated on that day?
+What is the name of the  pet vaccinated on that day?
 
 This analysis helps answer the following questions:
 1. Which pets received veterinary procedures on February 4, 2016?
