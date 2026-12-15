@@ -21,6 +21,7 @@ SQLITE
 
 
 ## Purpose of each query, insights/analysis derived
+
 1-  Write a query that joins owners and pets on OwnerID, pets and procedures_history on ProcedureSubCode .
 -- Retrieve the owner's name and surname AS FullName, the pet's name as 'Pet Name', and kind of pet, the gender, the procedure description and the procedure cost for each city .
 
@@ -63,6 +64,7 @@ This analysis helps answer the following questions:
 3. Can veterinary records be used to connect medical procedures with owner information?
 
    <img width="922" height="62" alt="image" src="https://github.com/user-attachments/assets/2fc5f0b6-1247-46e1-9015-ab14aaefca29" />
+   
 
 
 5---- Write a query that display the pet's name and kind, the owner's full name, the ProcedureDate.Calculate the total number of vaccinations for each pet.
@@ -70,9 +72,27 @@ This analysis helps answer the following questions:
 --Sort the results from highest to lowest vaccination count.
 --Display only the top 10 pets.
 
+This analysis helps answer the following questions:
+1. Which pets have received the highest number of vaccinations?
+2. Who are the owners of these pets?
+3. How many vaccinations has each pet received?
+4. What are the vaccination patterns among pets?
+   <img width="992" height="283" alt="image" src="https://github.com/user-attachments/assets/8615ebd7-261c-4d5d-9d7b-3f1da62175c0" />
+
+
 
 6-----Write a query that shows the pets that had a procedure on 2016-02-04.
 
 -- Display the pet's name, sex, gender, age, kind, and the owner's full name.
 
---What is the name of the  pet vaccinated on that day? 
+--What is the name of the  pet vaccinated on that day?
+
+This analysis helps answer the following questions:
+1. Which pets received veterinary procedures on February 4, 2016?
+2. Who are the owners of these pets?
+3. What is the age and type of each pet?
+4. Which pets received vaccinations on that day?
+5. What is the name of the pet vaccinated on that date?
+
+   <img width="1095" height="65" alt="image" src="https://github.com/user-attachments/assets/859e2e7e-6d56-48e6-9f57-c5e26ea0617d" />
+
